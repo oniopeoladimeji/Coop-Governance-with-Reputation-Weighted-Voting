@@ -5,8 +5,12 @@ authors = []
 telemetry = true
 cache_dir = '.\.cache'
 requirements = []
-[contracts.Coop-Governance-with-Reputation-Weighted-Voting]
+[contracts.Coop-Governance-with-Reputation]
 path = 'contracts/Coop-Governance-with-Reputation-Weighted-Voting.clar'
+clarity_version = 3
+epoch = 3.1
+[contracts.delegation-system]
+path = 'contracts/delegation-system.clar'
 clarity_version = 3
 epoch = 3.1
 [repl.analysis]
